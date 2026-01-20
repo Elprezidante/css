@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+    font-family: "Times New Roman", serif;
+    background-color: #ee9d80;
+}
+
+.container {
+    background-color: #ee9d82;
+    padding: 30px 40px 60px;
+    margin: 20px;
+}
+
+/* Title */
+.title {
+    text-align: center;
+    letter-spacing: 6px;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+/* Subtitle */
+.subtitle {
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Content Box */
+.content-box {
+    background-color: #9e2a2a;
+    color: white;
+    padding: 25px;
+    border-top: 6px solid purple;
+    border-left: 6px solid blue;
+    border-right: 6px solid goldenrod;
+    border-bottom: 6px solid green;
+    width: 85%;
+    
+}
+
+/* Button */
+.join-btn {
+    margin-top: 20px;
+    background-color: darkred;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    font-size: 12px;
+    cursor: pointer;
+    border-radius: 50px;
+}
